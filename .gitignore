@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+.terraform.tfstate.lock.info
+terraform.tfvars
+*.auto.tfvars
+
+# Journal personali (togli questa riga se vuoi versionarli)
+**/JOURNAL.md
